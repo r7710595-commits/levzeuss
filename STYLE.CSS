@@ -1,0 +1,56 @@
+.class{
+    background-color: green;
+    border: 12PX SOLID green;
+    text-align: center;
+    color: white
+}
+
+.BOTTOM{
+  background-color: rgb(21, 163, 59);  
+  padding: 5Px;
+  text-align: center;
+  width: 170px;
+}
+
+.table{
+    
+    width: 1600px;
+}
+
+.tr, td{
+    border: 1px SOLID black;
+    padding: 5PX;
+    padding-right: 17PX;
+    margin-bottom: 12PX;
+
+}
+
+
+.OFIS{
+    color: black;
+}
+
+.HUY{
+    background-color: azure;
+}
+.IMG{
+    width: 400PX;
+    height: auto;
+    border-radius: 13PX;
+}
+
+.PLO{
+    color: black;
+    
+}
+
+.H3{
+    text-align: center;
+    color: white;
+    background-color: black;
+}
+
+.imageme{
+    width: 400px;
+    height: 260px;
+}
